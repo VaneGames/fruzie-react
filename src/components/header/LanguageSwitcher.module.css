@@ -1,0 +1,62 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.trigger {
+  background: transparent;
+  /* border: 1px solid #ccc; */
+  padding: 6px 12px;
+  /* border-radius: 6px; */
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: var(--headerText);
+  outline: none;
+}
+
+.trigger:hover {
+  background: rgba(0, 0, 0, 0.05);
+  border-color: transparent;
+}
+
+/* Focus (tıklayınca ortaya çıkan mavi çerçeve) */
+.trigger:focus {
+  outline: none;
+  border-color: #ccc;
+  box-shadow: none;
+}
+
+/* Dropdown genişliği trigger ile aynı */
+.dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: white;
+  border-radius: 1px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  padding: 6px 0;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 100%; /* 👈 BURASI ÇÖZÜM */
+  z-index: 200;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.option {
+  background: white;
+  border: none;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: var(--headerText);
+  border-radius: 0;
+}
+
+.option:hover {
+  background: rgba(0, 0, 0, 0.07);
+}

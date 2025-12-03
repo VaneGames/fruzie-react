@@ -1,0 +1,47 @@
+/* Header */
+.container {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 150;
+  display: flex;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.content {
+  max-width: 1280px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.buttonContainerLarge {
+  display: flex;
+  gap: 12.5px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.buttonContainerSmall {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12.5px;
+  padding-left: 20px;
+  flex-grow: 1;
+  height: 100%;
+}
+
+.rightSide {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%); /* dikey merkezleme */
+  z-index: 200;
+  display: flex;
+  align-items: center;
+}

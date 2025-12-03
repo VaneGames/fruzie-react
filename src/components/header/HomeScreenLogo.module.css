@@ -1,0 +1,15 @@
+.logoContainer {
+  display: flex;
+  align-items: center;
+  z-index: 200;
+}
+
+.logo {
+  transition: 0.25s ease;
+  object-fit: contain;
+}
+
+.logo:hover {
+  opacity: 0.85;
+  transform: scale(1.03);
+}

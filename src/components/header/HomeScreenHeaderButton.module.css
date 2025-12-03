@@ -1,0 +1,17 @@
+.button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.25s ease;
+  display: inline-flex;
+}
+
+.button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.text {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--headerText);
+}
