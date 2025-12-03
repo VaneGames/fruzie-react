@@ -1,5 +1,3 @@
-import React from "react";
-
 export default function WavyArrow() {
   return (
     <svg height="150" width="300">
