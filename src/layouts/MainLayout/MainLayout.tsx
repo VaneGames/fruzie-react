@@ -4,6 +4,7 @@ import Footer from "./Footer";
 import styles from "./MainLayout.module.css";
 import { useDeviceTypeContext } from "../../context/DeviceTypeContext";
 import { HEADER_HEIGHT } from "../../constants/layout";
+import ScrollToTopButton from "../../components/buttons/ScrollToTopButton";
 
 interface MainLayoutProps {
   children: ReactNode;
@@ -17,9 +18,12 @@ const MainLayout: React.FC<MainLayoutProps> = ({ children }) => {
     <div className={styles["main-layout"]} style={{ paddingTop: paddingTop }}>
       <Header />
 
-      <main className={styles["main-content"]}>{children}</main>
+      <main className={styles["main-content"]}>
+        <div className={styles.container}>{children}</div>
+      </main>
 
       <Footer />
+      <ScrollToTopButton />
     </div>
   );
 };

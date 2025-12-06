@@ -7,7 +7,10 @@
 
 /* Main content */
 .main-content {
-  flex: 1; /* Esnek, Footer’a kadar büyür */
-  padding: 2rem;
+  flex: 1;
   background-color: var(--background);
+}
+
+.container {
+  width: 100%;
 }

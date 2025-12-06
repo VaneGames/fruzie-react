@@ -26,12 +26,16 @@ const LanguageSwitcher: React.FC = () => {
   }, []);
 
   const changeLang = (lang: string) => {
-    localStorage.setItem("lang", lang); // ⭐ save lang
+    localStorage.setItem("lang", lang);
     i18n.changeLanguage(lang).then(() => {
       window.location.reload();
     });
     setOpen(false);
   };
+
+  useEffect(() => {
+    document.documentElement.lang = i18n.language;
+  }, [i18n.language]);
 
   return (
     <div className={styles.wrapper} ref={containerRef}>

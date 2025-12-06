@@ -1,0 +1,13 @@
+.wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+  /* Üstte background3 rengi, altta transparan geçiş */
+  background: linear-gradient(
+    to bottom,
+    var(--background3) 0%,
+    var(--background3) 60%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}

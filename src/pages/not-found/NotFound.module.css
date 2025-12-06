@@ -1,0 +1,78 @@
+.wrapper {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.textBlock {
+  text-align: "center";
+}
+
+.textBlock h1 {
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--headerText);
+  margin-bottom: 16px;
+}
+
+.textBlock p {
+  font-size: 24px;
+  max-width: 600px;
+  line-height: 1.5;
+  color: var(--headerText);
+  letter-spacing: 0.36px;
+  line-height: 30px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.buttonWrapper {
+  margin-top: 32px;
+}
+
+.button {
+  display: inline-flex; /* inline-block yerine inline-flex */
+  align-items: center; /* dikey hizalama */
+  justify-content: center; /* yatay hizalama */
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--headerText);
+  text-decoration: none;
+  transition: background 0.2s ease;
+  gap: 8px; /* ikon ile yazı arasına boşluk */
+}
+
+.button:link,
+.button:visited,
+.button:hover,
+.button:active {
+  color: var(--headerText);
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: var(--primaryDark);
+}
+.button:hover svg {
+  transform: translateX(4px);
+  transition: transform 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  .textBlock h1 {
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 0px;
+  }
+
+  .textBlock p {
+    font-size: 18px;
+    font-weight: 450;
+    line-height: 30px;
+  }
+}

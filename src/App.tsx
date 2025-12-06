@@ -7,11 +7,13 @@ import AboutUs from "./pages/about-us/AboutUs";
 import ChocolateCoveredFruits from "./pages/chocolate-covered-fruits/ChocolateCoveredFruits";
 import WhereToBuy from "./pages/where-to-buy/WhereToBuy";
 import ContactUs from "./pages/contact-us/ContactUs";
+import NotFound from "./pages/not-found/NotFound";
 
 function App() {
   useEffect(() => {
     applyColors();
   }, []);
+
   return (
     <BrowserRouter>
       <Routes>
@@ -23,6 +25,8 @@ function App() {
         />
         <Route path="/where-to-buy" element={<WhereToBuy />} />
         <Route path="/contact-us" element={<ContactUs />} />
+
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   );

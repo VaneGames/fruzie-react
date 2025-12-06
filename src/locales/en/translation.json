@@ -4,5 +4,31 @@
     "chocolateCoveredFruits": "Chocolate-Covered Fruits",
     "whereToBuy": "Where to Buy",
     "contactUs": "Contact Us"
+  },
+  "heroSection": {
+    "tagline": "Real fruit. Real chill. Pure delight.",
+    "description": "Here, nature’s boldest flavors meet the smooth indulgence of chocolate. We freeze the freshest fruits and coat them in a delicate layer of chocolate to create a refreshing, one-of-a-kind treat.",
+    "welcome": "Welcome to Fruzie",
+    "discover": "Ready to discover your favorites?",
+    "crafted": "Each crafted with real fruit, our vibrant selection awaits:",
+    "products": "Berry Blend, Berry Blend Dark, Strawberry, Raspberry, Blackberry, Blueberry."
+  },
+  "productShowcase": {
+    "learnMore": "Learn More"
+  },
+  "productShowcaseList": {
+    "berryTitle": "Chocolate Covered Berry Blend",
+    "berryDesc": "This double chocolate delight preserves...",
+
+    "blueberryTitle": "Chocolate Covered Blueberry",
+    "blueberryDesc": "Indulge in the irresistible flavor..."
+  },
+  "frozenFruitSection": {
+    "frozenFruitCoated": "Frozen Fruit Coated with Premium Belgian Chocolate"
+  },
+  "notFound": {
+    "pageNotFound": "404 Page not found",
+    "noLongerAvailable": "The page you're looking for is no longer available. Click the button below to go back to the website.",
+    "goBack": "Go back to homepage"
   }
 }

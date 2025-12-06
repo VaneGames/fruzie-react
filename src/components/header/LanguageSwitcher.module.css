@@ -20,7 +20,6 @@
   border-color: transparent;
 }
 
-/* Focus (tıklayınca ortaya çıkan mavi çerçeve) */
 .trigger:focus {
   outline: none;
   border-color: #ccc;
@@ -40,7 +39,7 @@
   display: flex;
   flex-direction: column;
 
-  min-width: 100%; /* 👈 BURASI ÇÖZÜM */
+  min-width: 100%;
   z-index: 200;
   animation: fadeIn 0.15s ease-out;
 }

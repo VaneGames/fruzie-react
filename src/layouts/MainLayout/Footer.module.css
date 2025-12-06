@@ -1,7 +1,16 @@
 /* Footer */
 .app-footer {
-  background-color: #333;
-  color: #fff;
-  padding: 1rem 2rem;
+  width: 100%;
+  background-color: var(--headerText); /* veya var(--background-secondary) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Text düzgün ortalansın */
   text-align: center;
+  padding: 0 12px;
+}
+
+.app-footer p {
+  color: var(--background);
 }
