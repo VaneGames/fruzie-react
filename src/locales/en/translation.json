@@ -30,5 +30,23 @@
     "pageNotFound": "404 Page not found",
     "noLongerAvailable": "The page you're looking for is no longer available. Click the button below to go back to the website.",
     "goBack": "Go back to homepage"
+  },
+  "teaserCard": {
+    "ourLeadership": "Our leadership",
+    "ledBy": "Fruzie Company is led by a global leadership team with diverse expertise and experience in their respective fields.",
+    "learnMore": "Learn more about our leadership"
+  },
+  "howToEat": {
+    "howToEnjoyFruzie": "How to Enjoy Fruzie",
+    "theseSteps": "These steps are designed to let you savor the unique texture and taste of our product in the best way.",
+    "min": "min",
+    "asTheChocolateShell": "As the chocolate shell gently softens, the first notes of flavor begin to reveal themselves.",
+    "patienceIsTheSecret": "Patience is the secret ingredient. With every minute, the balance becomes more harmonious.",
+    "theTextureOfTheFruit": "The texture of the fruit and chocolate is nearing perfection, and a natural shine begins to appear.",
+    "onlyAFewMinutes": "Only a few minutes remain before the ideal tasting moment.",
+    "yourSensesAreAwakening": "Your senses are awakening; the flavors are about to reach their peak.",
+    "inJustAMoment": "In just a moment, the crisp chocolate and fresh fruit will unite in flawless harmony.",
+    "someCallItHappiness": "Some call it happiness… We call it the ‘True Flavor Moment.",
+    "nowItsTime": "Now it’s time to indulge: experience the perfect fusion of crunchy chocolate and refreshing fruit."
   }
 }

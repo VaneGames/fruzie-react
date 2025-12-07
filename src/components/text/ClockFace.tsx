@@ -1,10 +1,14 @@
 import React from "react";
 
 interface ClockFaceProps {
-  radius?: number; // saat çapı
+  radius?: number;
+  glassOpacity?: number;
 }
 
-const ClockFace: React.FC<ClockFaceProps> = ({ radius = 200 }) => {
+const ClockFace: React.FC<ClockFaceProps> = ({
+  radius = 200,
+  glassOpacity = 1,
+}) => {
   const minRadius = 180;
   const maxRadius = 320;
   const finalRadius = Math.min(Math.max(radius, minRadius), maxRadius);
@@ -29,12 +33,27 @@ const ClockFace: React.FC<ClockFaceProps> = ({ radius = 200 }) => {
         position: "relative",
         width: finalRadius * 2,
         height: finalRadius * 2,
-        // borderRadius: "50%",
-        // border: "4px solid black",
+        borderRadius: "50%",
+        overflow: "hidden",
       }}
     >
+      {/* GLASS OVERLAY */}
+      <div
+        className="clock-glass"
+        style={{
+          position: "absolute",
+          inset: 0,
+          backdropFilter: `blur(${glassOpacity * 10}px)`,
+          WebkitBackdropFilter: `blur(${glassOpacity * 10}px)`,
+          background: "rgba(255, 255, 255, 0.05)",
+          zIndex: 2,
+          pointerEvents: "none",
+        }}
+      />
       {romanNumbers.map((num, i) => {
-        const angle = (i / 12) * 360 - 90; // 12 noktayı daireye dağıt
+        const angle = (i / 12) * 2 * Math.PI; // radyan
+        const x = Math.cos(angle) * (finalRadius - 30);
+        const y = Math.sin(angle) * (finalRadius - 30);
 
         return (
           <div
@@ -44,11 +63,9 @@ const ClockFace: React.FC<ClockFaceProps> = ({ radius = 200 }) => {
               left: "50%",
               top: "50%",
               transform: `
-                rotate(${angle}deg)
-                translate(${finalRadius - 40}px)
-                rotate(${-angle}deg)
-              `,
-              transformOrigin: "0 0",
+      translate(${x}px, ${y}px)
+      translate(-50%, -50%)
+    `,
               fontSize: 24,
               fontWeight: 700,
             }}

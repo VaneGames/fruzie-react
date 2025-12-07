@@ -8,6 +8,7 @@ import FrozenFruitSection from "../../components/product/FrozenFruitSection";
 import { products } from "../../data/products";
 import ProductGrid from "../../components/product/ProductGrid";
 import HowToEat from "../../components/product/HowToEat";
+import TeaserCard from "../../components/cards/TeaserCard";
 
 const Home: React.FC = () => {
   return (
@@ -19,6 +20,7 @@ const Home: React.FC = () => {
       <FrozenFruitSection />
       <ProductGrid products={products} />
       <HowToEat />
+      <TeaserCard />
     </MainLayout>
   );
 };
